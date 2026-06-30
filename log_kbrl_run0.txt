@@ -1,0 +1,9 @@
+run 0: Environment created!
+run 0: KBRL agent created
+mean resources = 142.0638888888889
+total violations = 426
+mean adjusted = 0.14107142857142857
+mean accuracy = [0.97261905 0.97103175 0.97222222 0.96686508 0.94444444]
+run 0: KBRL agent trained
+run 0: Results saved!
+run 0 CONCLUIDO (guard)

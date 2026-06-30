@@ -1,0 +1,15 @@
+mean resources = 156.883
+total violations = 335
+mean adjusted = 0.308
+mean accuracy = [0.937 0.895 0.93  0.771 0.802]
+STEPS= 1000  tempo=  231.3s  (0.2313s/passo)
+mean resources = 162.4
+total violations = 820
+mean adjusted = 0.397
+mean accuracy = [0.8655 0.8695 0.8375 0.9115 0.754 ]
+STEPS= 2000  tempo=  506.7s  (0.2534s/passo)
+mean resources = 149.6665
+total violations = 593
+mean adjusted = 0.21225
+mean accuracy = [0.92925 0.95825 0.91675 0.93425 0.9495 ]
+STEPS= 4000  tempo= 1042.5s  (0.2606s/passo)

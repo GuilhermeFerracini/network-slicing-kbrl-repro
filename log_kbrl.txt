@@ -1,0 +1,77 @@
+run 2: Environment created!
+run 2: KBRL agent created
+run 0: Environment created!
+run 0: KBRL agent created
+run 1: Environment created!
+run 1: KBRL agent created
+!!! run 0 FALHOU em ./results/scenario_0/KBRL_97/:
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.6/concurrent/futures/process.py", line 175, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "experiments_kbrl.py", line 51, in evaluate
+    results = kbrl_agent.run(node_env, STEPS)
+  File "/work/kbrl_control.py", line 129, in run
+    new_state, reward, _, info = system.step(action)
+  File "/work/gym-ran_slice/gym_ran_slice/ran_slice.py", line 44, in step
+    state, info = self.node_b.step(action)
+  File "/work/node_b.py", line 78, in step
+    self.slot()
+  File "/work/node_b.py", line 38, in slot
+    slice_l1.slot()
+  File "/work/slice_l1.py", line 197, in slot
+    self.extract_users(departures)
+  File "/work/slice_l1.py", line 190, in extract_users
+    self.snr_generator.extract_user(ue_id)
+  File "/work/channel_models.py", line 194, in extract_user
+    self.users.pop(user_id)
+KeyError: 102
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "experiments_kbrl.py", line 76, in <module>
+    fut.result()
+  File "/usr/local/lib/python3.6/concurrent/futures/_base.py", line 425, in result
+    return self.__get_result()
+  File "/usr/local/lib/python3.6/concurrent/futures/_base.py", line 384, in __get_result
+    raise self._exception
+KeyError: 102
+mean resources = 130.5859126984127
+total violations = 416
+mean adjusted = 0.13115079365079366
+mean accuracy = [0.96865079 0.9718254  0.97678571 0.93630952 0.9672619 ]
+run 2: KBRL agent trained
+run 2: Results saved!
+mean resources = 164.953373015873
+total violations = 1712
+mean adjusted = 0.35555555555555557
+mean accuracy = [0.92777778 0.88392857 0.825      0.93194444 0.86388889]
+run 1: KBRL agent trained
+run 1: Results saved!
+run 1: Environment created!
+run 1: KBRL agent created
+run 0: Environment created!
+run 0: KBRL agent created
+run 2: Environment created!
+run 2: KBRL agent created
+mean resources = 140.0873015873016
+total violations = 499
+mean adjusted = 0.21984126984126984
+mean accuracy = [0.9640873  0.93928571 0.96111111 0.94821429 0.98055556]
+run 2: KBRL agent trained
+run 2: Results saved!
+mean resources = 143.39484126984127
+total violations = 1174
+mean adjusted = 0.26646825396825397
+mean accuracy = [0.92678571 0.88015873 0.94563492 0.90674603 0.88333333]
+run 0: KBRL agent trained
+run 0: Results saved!
+mean resources = 178.26031746031745
+total violations = 2794
+mean adjusted = 0.5503968253968254
+mean accuracy = [0.79920635 0.80634921 0.75615079 0.8547619  0.79563492]
+run 1: KBRL agent trained
+run 1: Results saved!

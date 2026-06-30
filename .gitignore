@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Dados pesados / gerados (NÃO versionar) ---
+# Baselines dos autores estão no repositório upstream (jjalcaraz-upct/network-slicing).
+results/
+results_AUTORES/
+trained_models/
+docs/
+# Mantemos figures/ (resultado leve) e datasets/ (necessário para rodar o simulador, ~29 MB).
+# Se quiser publicar também os seus .npz reduzidos, copie-os para uma pasta dedicada
+# (ex.: resultados_reduzidos/) e remova-a desta lista.
+
+# --- Diversos ---
+*.log
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.claude
+CLAUDE.md
+setup_log.md
+session2_log.md
+session3_plot_log.md
